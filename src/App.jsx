@@ -284,7 +284,7 @@ const App = () => {
             </header>
 
             {/* Hero com Imagem de Fundo */}
-            <section className="relative min-h-screen flex items-center justify-center overflow-hidden pt-20">
+            <section className="relative min-h-screen flex items-center justify-center overflow-hidden p-20">
                 {/* Background com gradiente e imagem */}
                 <div className="absolute inset-0 bg-linear-to-br from-emerald-900/95 via-teal-900/90 to-cyan-900/95">
                     <div className="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1490818387583-1baba5e638af?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80')] bg-cover bg-center mix-blend-overlay opacity-30"></div>
